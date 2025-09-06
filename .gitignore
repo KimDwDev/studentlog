@@ -1,0 +1,25 @@
+# 파일 서버
+file_server/admin
+file_server/material
+file_server/notice
+file_server/teacher
+file_server/user
+
+# 백엔드
+# go
+backend/go_backend/main_backend/.env
+backend/go_backend/main_backend/main
+backend/go_backend/main_backend/.env.prod
+
+# node
+backend/node_backend/main_backend/.env
+backend/node_backend/main_backend/.env.prod
+backend/node_backend/main_backend/node_modules
+backend/node_backend/main_backend/dist
+
+# 프론트엔드
+# react 
+frontend/react_frontend/main_frontend/node_modules
+frontend/react_frontend/main_frontend/.env
+frontend/react_frontend/main_frontend/.env.prod
+frontend/react_frontend/main_frontend/build

@@ -1,0 +1,100 @@
+.b {
+  align-self: stretch;
+  position: relative;
+}
+.div {
+  align-self: stretch;
+  position: relative;
+  font-size: 16px;
+  font-family: 'IBM Plex Sans KR';
+  color: #525252;
+}
+.signup3-student-body-ment-ment {
+  /* width: 234px; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: 24px;
+  font-family: 'Hancom MalangMalang';
+}
+.input {
+  position: relative;
+}
+.signup3-student-body-input {
+  align-self: stretch;
+  border-radius: 8px;
+  background-color: #ddd;
+  height: 47px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+  color: #797979;
+}
+.signup3-student-body-inputform {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5px;
+}
+.signup3-student-body-form {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 25px;
+  color: #525252;
+}
+form {
+  width: 100%;
+}
+.signup3-student-btn {
+  align-self: stretch;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 10px;
+  box-sizing: border-box;
+  color: #fbfbfb;
+  margin-top: 24px;
+  width: 100%;
+  border:none
+}
+.signup3-student-body {
+  width: 375.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 35px;
+}
+.signup3-student {
+  width: 100%;
+  position: relative;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 16px;
+  color: #1f1f1f;
+  font-family: 'IBM Plex Sans KR';
+  padding-bottom: 120px;
+}
+
+.signup-error-message {
+  margin-top: 0px;
+  font-size: 12px;
+  color: rgb(185, 0, 0);
+}

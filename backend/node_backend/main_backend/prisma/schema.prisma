@@ -1,0 +1,80 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  category_id String @id @default(uuid()) @db.Uuid
+  category String @unique @db.VarChar(255)
+
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  contents Content[] @relation("Category")
+  originmaterials OriginMaterial[] @relation("Category")
+
+  @@map("BNVL_CATEGORY_TB")
+}
+
+model Content {
+
+  // 모델 관리 열 
+  content_id String @id @default(uuid()) @db.Uuid
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  // 컨텐츠 내용 
+  category_id String @db.Uuid
+  category String @db.VarChar(255)
+  subject String @db.VarChar(255)
+  chapter String @db.VarChar(255)
+  topic String @db.VarChar(255)
+  content String @db.Text
+  file_path String @db.VarChar(255) 
+
+  // 데이터 번호 양수만 가능 
+  chapter_number Int @db.Integer 
+  topic_number Int @db.Integer 
+
+  categorys Category @relation("Category",fields: [category_id],references: [category_id], onDelete: Cascade, onUpdate: Cascade)
+  originmaterials OriginMaterial[] @relation("Content")
+
+  @@unique([category, subject, chapter, topic])
+  @@unique([subject, chapter_number, topic_number])
+
+  @@map("BNVL_CONTENT_TB")
+}
+
+model OriginMaterial {
+  origin_material_id String @id @default(uuid()) @db.Uuid
+
+  category_id String @db.Uuid 
+  categorys Category @relation("Category", fields: [category_id], references: [category_id], onDelete: Cascade, onUpdate: Cascade)
+
+  file_path String @db.VarChar(255)
+  file_type String @db.VarChar(100)
+
+  content_id String @db.Uuid 
+  contents Content @relation("Content", fields: [content_id], references: [content_id], onDelete: Cascade, onUpdate: Cascade)
+
+  material_title String @db.VarChar(255)
+  topic_name String @db.VarChar(255) 
+  access_level String @db.VarChar(100) // ADMIN, ALL
+
+  created_at DateTime @default(now())
+  updated_at DateTime @updatedAt
+
+  @@unique([content_id, file_path])
+
+  @@map("BNVL_ORIGIN_MATERIAL_TB")
+}

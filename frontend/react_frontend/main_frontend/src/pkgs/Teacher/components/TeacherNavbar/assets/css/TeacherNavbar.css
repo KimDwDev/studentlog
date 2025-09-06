@@ -1,0 +1,134 @@
+.c {
+  position: relative;
+}
+.subjectmanage-nav-title {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+}
+.home-icon {
+  width: 30px;
+  position: relative;
+  height: 30px;
+}
+.subjectmanage-nav-menu-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+.subjectmanage-nav-menu {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  /* padding: 0px 21px; */
+  font-size: 1rem;
+  gap: 5px;
+}
+.subjectmanage-nav-menu2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 1rem;
+
+  gap: 5px;
+}
+.bar-chart-4-bars-icon {
+  width: 25.8px;
+  position: relative;
+  height: 23.3px;
+}
+.subjectmanage-nav-menus-child {
+  align-self: stretch;
+  position: relative;
+  border-top: 1px solid #c2c2c2;
+  box-sizing: border-box;
+  height: 1px;
+}
+
+.subjectmanage-nav-menus {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+  color: #000;
+}
+.subjectmanage-nav-menuframe {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+  padding-left: 12px;
+  color: #747474;
+}
+.subjectmanage-profile-img-icon {
+  align-self: stretch;
+  position: relative;
+  border-radius: 999px;
+  max-width: 100%;
+  overflow: hidden;
+  height: 133px;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.subjectmanage-profile {
+  /* position: absolute; */
+  /* top: 103px;
+  left: 115px; */
+  width: 133px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.school-icon {
+  width: 24px;
+  position: relative;
+  height: 24px;
+}
+.subjectmanage-tutor-header {
+  /* position: absolute;
+  top: 27px;
+  left: 27px; */
+  /* width: 309px; */
+  height: 24px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  font-size: 16px;
+}
+.subjectmanage-nav-frame {
+  width: 15%;
+  position: relative;
+  height: 737px;
+}
+.subjectmanageGoMainMenu {
+  cursor: pointer;
+}
+.classroomListBtn {
+  cursor: pointer;
+}
+.classroomMakeBtn{
+  cursor: pointer;
+}
+.subjectmanage-ntop {
+  display: flex;
+  flex-direction: column;
+  gap : 16px;
+  justify-content: center;
+  align-items: center;
+}

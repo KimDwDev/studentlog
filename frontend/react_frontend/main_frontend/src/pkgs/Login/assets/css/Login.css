@@ -1,0 +1,202 @@
+/* .b {
+  align-self: stretch;
+  position: relative;
+  display: inline-block;
+  height: 41px;
+  flex-shrink: 0;
+} */
+.p {
+  margin: 0;
+}
+.signin-form-top-ment-body {
+  align-self: stretch;
+  position: relative;
+  font-size: 16px;
+  font-family: 'IBM Plex Sans KR';
+  color: #525252;
+}
+.signin-form-top-ment {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.signin-form-type {
+  width: 120px;
+  border-radius: 8px;
+  background-color: #ddd;
+  height: 28px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+.signin-form-type1 {
+  width: 121px;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 28px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 50px;
+  box-sizing: border-box;
+  color: #f8f8f8;
+}
+.signin-form-type2 {
+  padding: 0;
+  width: 120px;
+  border-radius: 8px;
+  background-color: #ddd;
+  height: 28px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 50px;
+  box-sizing: border-box;
+  color: #000;
+}
+.signin-form-top-type {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  font-size: 16px;
+  color: #373737;
+  font-family: 'IBM Plex Sans KR';
+}
+.signin-form-top {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 16px;
+  font-size: 24px;
+  font-family: 'Hancom MalangMalang';
+}
+.div4 {
+  align-self: stretch;
+  position: relative;
+}
+.input {
+  position: relative;
+}
+input {
+  align-self: stretch;
+  border-radius: 8px;
+  border: none;
+  background-color: #ddd;
+  height: 47px;
+  display: flex;
+  flex-direction: row;
+  /* align-items: center; */
+  /* justify-content: flex-start; */
+  padding: 10px;
+  box-sizing: border-box;
+  color: #797979;
+  width: 100%;
+  outline: none;
+}
+.signin-form-mid-input {
+  width: 100%;
+}
+.signin-form-mid-form {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5px;
+}
+.div6 {
+  align-self: stretch;
+  position: relative;
+  color: #797979;
+  text-align: right;
+}
+.signin-form-mid {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 15px;
+  color: #525252;
+}
+.signin-btn {
+  margin-top: 15px;
+  border:none;
+  align-self: stretch;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 167px 12px 164px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+/* .div8 {
+  color: #0098ed;
+} */
+.signin-form-bottom {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  color: #fbfbfb;
+}
+.signin-form {
+  width: 375.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 45px;
+  font-size: 16px;
+  color: #1f1f1f;
+  font-family: 'IBM Plex Sans KR';
+}
+.signin {
+  width: 100%;
+  position: relative;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 190px;
+  text-align: left;
+  font-size: 24px;
+  color: #000;
+  font-family: 'Hancom MalangMalang';
+  padding: 100px 0px;
+}
+
+.signin-gosignup {
+  cursor: pointer;
+}
+
+.signin-error-message {
+  margin-top: 0px;
+  font-size: 12px;
+  color: rgb(185, 0, 0);
+}
+
+.forget-btn {
+  font-size: 12px;
+  color: rgb(165, 165, 165);
+}

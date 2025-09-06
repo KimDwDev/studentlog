@@ -1,0 +1,55 @@
+.b {
+  align-self: stretch;
+  position: relative;
+}
+.div {
+  position: relative;
+}
+.signup1-selecttype-btn {
+  align-self: stretch;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+.signup1-selecttype-form {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 20px;
+  text-align: left;
+  font-size: 16px;
+  color: #fbfbfb;
+  font-family: 'IBM Plex Sans KR';
+}
+.signup1-selecttype-body {
+  width: 371px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 39px;
+}
+.signup1-selecttype {
+  padding: 100px 0;
+  width: 100%;
+  position: relative;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  font-size: 24px;
+  color: #1f1f1f;
+  font-family: 'Hancom MalangMalang';
+}
+

@@ -1,0 +1,170 @@
+.d {
+  position: relative;
+}
+.subjectgen-title {
+  width: 150px;
+  flex-shrink: 0; /* 크기를 고정시킴 */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  /* justify-content: center; */
+  padding: 10px;
+}
+.subjectgen-input {
+  width: 750px;
+  border-radius: 8px;
+  background-color: #fff;
+  border: 1px solid #b8b8b8;
+  box-sizing: border-box;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+  font-size: 16px;
+}
+.subjectgen-titleinput {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 37px;
+  text-align: left;
+}
+.subjectgen-input1 {
+  width: 891px;
+  position: relative;
+  border-radius: 9px;
+  background-color: #fff;
+  border: 1px solid #aeaeae;
+  box-sizing: border-box;
+  height: 48px;
+}
+.subjectgen-titleinput1 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 37px;
+}
+.subjectgen-title2 {
+  width: 150px;
+  flex-shrink: 0; /* 크기를 고정시킴 */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  /* justify-content: center; */
+  padding: 10px;
+  z-index: 0;
+}
+.subjectgen-input2 {
+  width: 891px;
+  position: relative;
+  border-radius: 9px;
+  background-color: #fff;
+  border: 1px solid #aeaeae;
+  box-sizing: border-box;
+  height: 48px;
+  z-index: 1;
+}
+.subjectgen-titleinput-child {
+  width: 32px;
+  position: absolute;
+  margin: 0 !important;
+  top: 9px;
+  left: 977px;
+  height: 32px;
+  object-fit: contain;
+  z-index: 2;
+}
+.subjectgen-titleinput2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  gap: 37px;
+}
+.subjectgen-titleinput3 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  gap: 37px;
+}
+.subjectgen-inputs {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 47px;
+}
+.subjectgen-btn {
+  width: 276px;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0px;
+  box-sizing: border-box;
+  text-align: left;
+  font-size: 16px;
+  color: #fbfbfb;
+  font-family: 'IBM Plex Sans KR';
+}
+.subjectgen-container {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 87px;
+  text-align: right;
+  font-size: 24px;
+  color: #747474;
+  font-family: 'Hancom MalangMalang';
+}
+
+.subjectgen-error {
+    margin-top: 0px;
+  font-size: 12px;
+  color: rgb(185, 0, 0);
+}
+
+.subjectgen-inputs input,
+.subjectgen-inputs textarea,
+.subjectgen-inputs select {
+  background-color: #fff;
+  border: none;
+  border-radius: 8px;
+  height: 47px;
+  font-size: 16px;
+  resize: none;
+  width: 1000px;
+}
+.forsubjectgen-btn {
+  display: flex;
+  justify-content: center;
+}
+.subjectgen-btn {
+  border: none;
+  border-radius: 8px;
+  background-color: #9780cb;
+  margin-top: 24px;
+  font-weight: bold;
+  font-size: 20px;
+  font-family: 'Hancom MalangMalang';
+}

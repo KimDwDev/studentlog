@@ -1,0 +1,295 @@
+.accountpage-pinformation {
+  width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 68px;
+  color: #000;
+}
+.accountpage-component1-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+.accountpage-component12-body {
+  align-self: stretch;
+  border-bottom: 1px solid #000;
+  box-sizing: border-box;
+  padding: 8px 0;
+}
+.accountpage-component1-body {
+  align-self: stretch;
+  /* border-bottom: 1px solid #000; */
+  box-sizing: border-box;
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.accountpage-component1-body input {
+  width: 150px;
+  display: inline;
+  background-color: white;
+  border-bottom: #000 1px solid;
+  border-radius: 0;
+  text-align: center;
+}
+.accountpage-component1 {
+  width: 612px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.accountpage-component2 {
+  /* align-self: stretch; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+}
+.accountpage-component1-body4 {
+  align-self: stretch;
+  /* border-bottom: 1px solid #000; */
+  box-sizing: border-box;
+  height: 45px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 10px;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.accountpage-component1-body4 div {
+  width: 150px;
+  font-size: 16px;
+  font-weight: bold;
+}
+.accountpage-component1-body4 input {
+  background-color: white;
+  border-radius: 0;
+  border-bottom: 1px solid black;
+}
+.accountpage-component15 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+  font-size: 24px;
+}
+.accountpage-component1-body5 {
+  /* align-self: stretch; */
+  border-bottom: 1px solid #000;
+  box-sizing: border-box;
+  height: 45px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+}
+.pw-error {
+  margin-top: 0px;
+  font-size: 12px;
+  color: rgb(185, 0, 0);
+}
+.accountpage-password-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #414141;
+  font-family: 'Noto Sans KR';
+}
+.accountpage-password-container button {
+  border: none;
+  background-color: #9780CB;
+  color: #FBFBFB;
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-family: "Pretendard";
+}
+.changePhoneNumberBtn {
+  border: none;
+  background-color: #9780CB;
+  color: #FBFBFB;
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 8px 20px;
+  cursor: pointer;
+  font-family: "Pretendard";
+}
+.accountpage-password-btn {
+  border-radius: 8px;
+  background-color: #9780CB;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  font-size: 24px;
+  color: #FBFBFB;
+}
+.accountpage-coupon-container {
+  /* align-self: stretch; */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1px;
+}
+.accountpage-name {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.accountpage-coupon-btn-contain {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 10px 0 10px 10px;
+  font-size: 24px;
+  color: #4F4F4F;
+}
+.accountpage-coupon-ment-btn {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.accountpage-coupon-btn {
+  border-radius: 8px;
+  background-color: #9780CB;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  color: #FBFBFB;
+}
+.accessBtn {
+  cursor: pointer;
+  font-size: 16px;
+}
+.b {
+  align-self: stretch;
+  position: relative;
+}
+.b1 {
+  align-self: stretch;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 187px;
+  flex-shrink: 0;
+}
+.coupon-auth-array {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.coupon-auth-input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  font-size: 68px;
+  color: #515151;
+}
+.coupon-auth-input input {
+  width: 70px;
+  font-weight: bold;
+  font-size: 40px;
+  height: 70px;
+  text-align: center;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25) inset;
+  border-radius: 4px;
+  background-color: #fff;
+}
+.coupon-auth-input input[type=number]::-webkit-outer-spin-button,
+.coupon-auth-input input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.coupon-auth-btn {
+  width: 895px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 20px;
+  background-color: #9780CB;
+  height: 133px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+  font-size: 64px;
+  color: #fff;
+}
+.coupon-auth-container {
+  /* width: 350px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+.coupon-auth-background {
+  border: none;
+  width: 500px;
+  position: fixed;
+  backdrop-filter: blur(20px);
+  background-color: rgba(255, 255, 255, 0.7);
+  /* height: 100vh; */
+  overflow: hidden;
+  text-align: center;
+  font-size: 24px;
+  color: #131313;
+  border-radius: 8px;
+}
+.coupon-auth-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+.coupon-auth-form button {
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  background-color: #9780CB;
+  height: 72px;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  width: 200px;
+  cursor: pointer;
+}
+.closeModalBtn {
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  border-radius: 12px;
+  background-color: #9780CB;
+  height: 72px;
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  width: 200px;
+  cursor: pointer;
+}

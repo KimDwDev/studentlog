@@ -1,0 +1,61 @@
+/* 전체 프로필 이미지 업로드 폼 컨테이너 */
+.accountpage-profile-container {
+  width: 228px;
+  max-width: 100%; /* 반응형 디자인 */
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px; /* 간격을 적절히 조정 */
+  padding: 20px;
+  background-color: #F8F9FA; /* 밝은 배경색 추가 */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/* 프로필 이미지 업로드 버튼 섹션 */
+.accountpage-profile-img-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+/* 숨겨진 파일 입력 요소와 라벨 연결 */
+.profileBtn {
+  text-align: center;
+  width: 100%;
+  cursor: pointer;
+  background-color: #007BFF; /* 버튼의 배경색 */
+  color: #FFFFFF; /* 텍스트 색상 */
+  border: none;
+  padding: 10px 20px; /* 버튼의 패딩 */
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background-color 0.3s ease; /* 호버 시 색상 전환 */
+}
+.profileBtn:hover {
+  background-color: #0056B3; /* 호버 시 배경색 변경 */
+}
+/* 파일 이름 표시 스타일 */
+.profileFileName {
+  font-size: 14px;
+  color: #333; /* 텍스트 색상 */
+  text-align: center;
+  margin-top: 5px; /* 간격 추가 */
+}
+/* 제출 버튼 스타일 */
+.profileSubmit {
+  cursor: pointer;
+  background-color: #9780CB; /* 제출 버튼 배경색 */
+  color: #FFFFFF; /* 버튼 텍스트 색상 */
+  border: none;
+  padding: 10px 20px; /* 패딩 설정 */
+  border-radius: 5px;
+  font-size: 14px;
+  margin-top: 10px; /* 상단 간격 */
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+.profileSubmit:hover {
+  background-color: #218838; /* 호버 시 배경색 변경 */
+}

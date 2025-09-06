@@ -1,0 +1,47 @@
+.subjectmanage-midline-child {
+  width: 1px;
+  position: relative;
+  border-right: 1px solid #c2c2c2;
+  box-sizing: border-box;
+  height: 1081px;
+}
+.subjectmanage-midline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+}
+.subjectmanage-main {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 11px 0px;
+  box-sizing: border-box;
+  gap: 27px;
+  color: #747474;
+}
+.subjectmanage {
+  width: 100%;
+  position: relative;
+  background-color: #f6f3ff;
+  /* height: 1200px; */
+  overflow: hidden;
+  text-align: left;
+  font-size: 16px;
+  color: #1f1f1f;
+  font-family: 'Hancom MalangMalang';
+}
+.subjectmanage-frame {
+  /* position: absolute;
+  top: 0px;
+  left: 0px; */
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  /* gap: 40px; */
+  padding-bottom: 200px;
+}

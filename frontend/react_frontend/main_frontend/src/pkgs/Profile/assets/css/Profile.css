@@ -1,0 +1,69 @@
+.a {
+  position: relative;
+}
+.accountpage-frame {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 68px;
+  text-align: left;
+  font-size: 24px;
+  color: #000;
+}
+.accountpage-container {
+  margin: 40px 0;
+  width: 1200px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 22px;
+}
+.accountpage-element {
+  margin-top: 40px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  /* gap: 50px; */
+  font-size: 16px;
+  color: #FBFBFB;
+}
+.accountpage-profile-img-icon {
+  align-self: stretch;
+  position: relative;
+  border-radius: 999px;
+  max-width: 100%;
+  overflow: hidden;
+  height: 228px;
+  flex-shrink: 0;
+  object-fit: cover;
+  background-color: #BABABA;
+}
+.accountpage-profile-img-btn {
+  width: 100%;
+  border-radius: 8px;
+  /* background-color: #9780CB; */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.accountpage-midline-child {
+  width: 1px;
+  position: relative;
+  border-right: 1px solid #BABABA;
+  box-sizing: border-box;
+  height: 950px;
+}
+.accountpage-midline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+}

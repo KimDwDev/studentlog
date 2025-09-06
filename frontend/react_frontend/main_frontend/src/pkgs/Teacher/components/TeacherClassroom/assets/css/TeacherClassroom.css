@@ -1,0 +1,234 @@
+.subjectmanage-search-intput-child {
+  /* align-self: stretch;
+  position: relative; */
+  max-width: 600px;
+  display: flex;
+  border-radius: 9px;
+  background-color: #fff;
+  border: 1px solid #aeaeae;
+  box-sizing: border-box;
+  height: 36px;
+}
+.subjectmanage-search-intput {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-search-btn {
+  border: none;
+  width: 187px;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 36px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 0px;
+  box-sizing: border-box;
+  font-family: 'Hancom MalangMalang';
+  color: #fbfbfb;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+}
+.subjectmanage-search-search {
+  width: 100%;
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.subjectmanage-search {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-col- {
+  width: 107px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-col-1 {
+  width: 620px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-col-2 {
+  width: 200px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-col-3 {
+  width: 150px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-prop {
+  align-self: stretch;
+  border-top: 1px solid #c1c0c6;
+  border-bottom: 1px solid #c1c0c6;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.subjectmanage-contentlist-row- {
+  width: 107px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-row-4 {
+  align-self: stretch;
+  position: relative;
+  font-size: 16px;
+}
+.subjectmanage-contentlist-row-2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px;
+}
+.subjectmanage-contentlist-row-5 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5px;
+  font-size: 16px;
+}
+.subjectmanage-contentlist-row-1 {
+  width: 397px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 13px;
+}
+.subjectmanage-contentlist-titl {
+  width: 620px;
+  /* height: 200px; */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-row-8 {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.container {
+  width: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.frame-group {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.frame-parent {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.subjectmanage-contentlist-row-9 {
+  width: 150px;
+  height: 200px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  box-sizing: border-box;
+}
+.subjectmanage-contentlist-row {
+  align-self: stretch;
+  border-bottom: 1px solid #c1c0c6;
+  box-sizing: border-box;
+  height: 150px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.subjectmanage-contentlist {
+  width: 100%;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: 16px;
+  color: #747474;
+  font-family: 'Hancom MalangMalang';
+}
+.subjectmanage-contentlist-cont {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  font-size: 16px;
+  color: #fbfbfb;
+  font-family: 'IBM Plex Sans KR';
+}
+.subjectmanageClassName {
+  cursor: pointer;
+}
+.schoolIconImg {
+  cursor: pointer;
+}
+.schoolOptionDeleteBox {
+  cursor: pointer;
+}

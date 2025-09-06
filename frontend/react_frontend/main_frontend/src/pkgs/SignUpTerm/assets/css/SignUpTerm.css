@@ -1,0 +1,189 @@
+.unchecked-checkbox-icon {
+  width: 20px;
+  position: relative;
+  height: 20px;
+  object-fit: cover;
+}
+.div {
+  align-self: stretch;
+  position: relative;
+}
+.lorem-ipsum-dolor {
+  margin: 0;
+}
+.suscipit-porttitor {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.signup2-terms-form1-text {
+  align-self: stretch;
+  position: relative;
+  font-family: 'Inria Serif';
+  color: #666666;
+}
+.signup2-terms-form1-textwraper {
+  width: 479px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  font-size: 15px;
+}
+.signup2-terms-form1 {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 11px;
+  font-size: 20px;
+  color: #232323;
+}
+.signup2-terms-form2-form-title-check {
+  position: relative;
+  font-size: 13px;
+}
+.signup2-terms-form2-form-title-check2 {
+  color: #666666;
+  font-size: 13px;
+  font-weight: bold;
+
+}
+.signup2-terms-form2-form-title-title {
+  position: relative;
+  font-size: 15px;
+  color: #232323;
+  font-weight: bold;
+}
+.signup2-terms-form2-form-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.signup2-terms-form2-form-title-title-title {
+  margin: 0;
+  color: #252525;
+  font-size: 15px;
+}
+.lorem-ipsum-dolor-container1 {
+  width: 490px;
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.signup2-terms-form2-form-body {
+  align-self: stretch;
+  border-radius: 8px;
+  border: 1px solid #818181;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  font-size: 18px;
+  color: #666666;
+  font-family: 'Inria Serif';
+}
+.signup2-terms-form2-form {
+  width: 510px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+}
+.signup2-terms-form2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.signup2-terms-form2 {
+  align-self: stretch;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  color: #666666;
+  margin-bottom: 40px;
+}
+.signup2-terms-body-top {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 25px;
+}
+.signup2-terms-body-btn {
+  width: 371px;
+  border-radius: 8px;
+  background-color: #9780cb;
+  height: 48px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 10px;
+  box-sizing: border-box;
+  font-size: 16px;
+  color: #fbfbfb;
+  cursor: pointer;
+}
+.signup2-terms-body {
+  width: 548px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.signup2-terms {
+  width: 100%;
+  position: relative;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: left;
+  font-size: 15px;
+  color: #9780cb;
+  font-family: 'IBM Plex Sans KR';
+  padding-bottom: 120px;
+}
+
+.terms_box {
+  height: 120px;
+  overflow-y: auto;
+  font-size: 13px;
+}
+
+.terms_box::-webkit-scrollbar {
+  width: 8px; /* 스크롤바의 너비 */
+}
+
+.terms_box::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.terms_box::-webkit-scrollbar-thumb {
+  background: #8a8a8a; /* 핸들의 배경을 투명하게 설정 */
+  border-radius: 10px; /* 둥근 모서리 설정 */
+  height: 40px;
+  border: 2px solid transparent; /* 핸들 자체에 보더를 추가해 눈에 띄게 만들 수 있음 */
+}
+
+.terms_box h2 {
+  font-size: 14px;
+  color: #252525;
+
+}
+
+.essential {
+  color:#9780cb;
+  font-weight: bold;
+}

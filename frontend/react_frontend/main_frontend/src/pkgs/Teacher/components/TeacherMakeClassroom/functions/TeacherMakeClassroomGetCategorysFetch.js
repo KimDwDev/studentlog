@@ -1,0 +1,30 @@
+
+
+export const TeacherMakeClassroomGetCategorysFetch = async ( url ) => {
+  try {
+    const response = await fetch(url, {
+      method : "GET",
+      headers : {
+        "Content-Type" : "application/json",
+        "X-Requested-With" : "XMLHttpRequest",
+      },
+      credentials : "include",
+    })
+
+    if (!response.ok) {
+      if (response.status === 500) {
+        alert("서버에 오류 발생")
+        throw new Error("서버에 오류가 발생했습니다")
+      } else {
+        alert("오류가 발생했습니다")
+        throw new Error(`오류가 발생했습니다 오류번호: ${response.status}`)
+      }
+    } 
+
+    const data = await response.json()
+    return data
+
+  } catch (err) {
+    throw err
+  }
+}

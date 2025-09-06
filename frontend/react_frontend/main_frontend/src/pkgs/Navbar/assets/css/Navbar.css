@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  line-height: normal;
+  }
+.mainlogo-icon {
+  align-self: stretch;
+  position: relative;
+  width: 140px;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+  cursor: pointer;
+}
+.mainlogo-wraper {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  box-sizing: border-box;
+}
+.nav-btn {
+  align-self: stretch;
+  /* width: 20px; */
+  position: relative;
+  display: inline-block;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+.headerleft-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+}
+.headerleft {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  /* gap : 70px */
+  width: 300px;
+}
+.nav-toggle-icon {
+  width: 30px;
+  position: relative;
+  height: 30px;
+  cursor: pointer;
+}
+.headerright-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  gap: 10px;
+  position: relative;
+}
+.headerright {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+}
+.header {
+  align-self: stretch;
+  background-color: #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 250px;
+  font-size: 16px;
+  color: #000;
+}
+.squared-menu-icon {
+  cursor: pointer;
+  width: 30px
+}
+.navbar-dropdown-top {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.navbar-dropdown-usermail {
+  font-size: 16px;
+}
+.navbar-dropdown-menu {
+  position: absolute;
+  top: 50px; /* 조정 필요 */
+  left: -180px;
+  border-radius: 8px;
+  background-color: white;
+  border: #D6D6D6 solid 1px;
+  z-index: 1;
+  padding: 10px;
+  width: 250px;
+  gap: 24px;
+  display: flex;
+  flex-direction: column;
+}
+.navbar-dropdown-menu p {
+  margin: 0;
+  padding: 8px 0;
+}
+.navbar-dropdown-menus {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  gap: 5px;
+  width: 100%;
+}
+.dropdown-menubtn {
+  display: flex;
+  justify-content: center;
+  background-color: #5B37AC;
+  border-radius: 8px;
+  padding: 8px 10px;
+  width: 100%;
+  color: #FAFAFA;
+}
+.dropdown-menubtn2 {
+  background-color: #E7E7E7;
+  color: #000;
+  cursor: pointer;
+}
+.navbar-dropdown-menu button {
+  background-color: transparent;
+  border: none;
+  color: #007BFF;
+  cursor: pointer;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.navbar-dropdown-usericon {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  border-radius: 999px;
+  background-color: #D6D6D6;
+}
+.lms {
+  position: relative;
+  cursor: pointer;
+}
+.toggle-btn {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 10px;
+}
+.toggle-sep-child {
+  align-self: stretch;
+  position: relative;
+  border-top: 1px solid #CDCDCD;
+  box-sizing: border-box;
+  height: 1px;
+}
+.toggle-sep {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 10px 0px;
+}
+.toggle-container {
+  width: 120px;
+  top:50px;
+  left:10px;
+  z-index: 1;
+  position: absolute;
+  border-radius: 8px;
+  border: #D6D6D6 solid 1px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 0px;
+  box-sizing: border-box;
+  text-align: left;
+  font-size: 16px;
+  color: #000;
+}
+.userEmailBtn {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  background-color: #5B37AC;
+  border-radius: 8px;
+  padding: 8px 10px;
+  width: 100%;
+  color: #FAFAFA;
+}

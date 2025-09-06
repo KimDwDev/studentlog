@@ -1,0 +1,318 @@
+.write-left-title-input {
+    width: 526px;
+    position: relative;
+    border-radius: 9px;
+    background-color: #fff;
+    border: 1px solid #aeaeae;
+    box-sizing: border-box;
+    height: 48px;
+}
+.write-left-title-container {
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.write-left-title-container b,
+.write-left-title-container1 b {
+    width: 120px;
+    flex-shrink: 0;
+    text-align: left;
+}
+.write-left-flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+.b13 {
+    position: relative;
+    z-index: 0;
+}
+.write-left-title-input1 {
+    width: 526px;
+    position: relative;
+    border-radius: 9px;
+    background-color: #fff;
+    border: 1px solid #aeaeae;
+    box-sizing: border-box;
+    height: 48px;
+    z-index: 1;
+}
+.arrow-drop-down-circle-icon {
+    width: 24px;
+    position: absolute;
+    margin: 0 !important;
+    top: 12px;
+    left: 633px;
+    height: 24px;
+    z-index: 2;
+}
+.write-left-title-container1 {
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+.xlsx {
+    width: 140px;
+    position: relative;
+    display: inline-block;
+    flex-shrink: 0;
+}
+.fileupload-title {
+    width: 185px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 6px;
+}
+.fileupload-title-container {
+    width: 300px;
+    border-radius: 9px 0px 0px 9px;
+    background-color: #fff;
+    border-top: 1px solid #aeaeae;
+    border-bottom: 1px solid #aeaeae;
+    border-left: 1px solid #aeaeae;
+    box-sizing: border-box;
+    height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 10px;
+}
+.fileupload-btn {
+    width: 150px;
+    border-radius: 0px 9px 9px 0px;
+    background-color: #9780cb;
+    border-top: 1px solid #aeaeae;
+    border-right: 1px solid #aeaeae;
+    border-bottom: 1px solid #aeaeae;
+    box-sizing: border-box;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    text-align: left;
+    color: #fbfbfb;
+}
+.fileupload-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    font-size: 16px;
+    color: #8e8e8e;
+    font-family: 'IBM Plex Sans KR';
+}
+.xlsx {
+    overflow: hidden;
+    white-space: nowrap;
+}
+.fileshare-btn {
+    width: 197px;
+    border-radius: 8px;
+    background-color: #9780cb;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 0px;
+    box-sizing: border-box;
+    text-align: left;
+    font-size: 16px;
+    color: #fbfbfb;
+    font-family: 'IBM Plex Sans KR';
+    border: none;
+}
+.write-left {
+    /* width: 671px; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 16px;
+}
+.clipboard-icon {
+    width: 26px;
+    position: relative;
+    height: 26px;
+    object-fit: cover;
+}
+.div {
+    align-self: stretch;
+    position: relative;
+    font-size: 12px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.fileshare-tb {
+    width: 387px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 15px;
+}
+.fileshare-detail {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 7px;
+    z-index: 0;
+}
+.more-vert-icon1 {
+    width: 4px;
+    position: relative;
+    height: 16px;
+    z-index: 1;
+}
+.fileshare-option {
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0px 10px;
+}
+.fileshare-option-line {
+    width: 43px;
+    position: relative;
+    border-top: 1px solid #5e5e5e;
+    box-sizing: border-box;
+    height: 1px;
+}
+.fileshare-options {
+    width: 42px;
+    margin: 0 !important;
+    position: absolute;
+    top: 16px;
+    left: 487px;
+    border-radius: 6px;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2px 0px;
+    box-sizing: border-box;
+    gap: 3px;
+    z-index: 2;
+    font-size: 12px;
+    color: #484848;
+}
+.fileshare {
+    width: 100%;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    box-sizing: border-box;
+    position: relative;
+}
+.fileshare-detail1 {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 7px;
+}
+.fileshare1 {
+    width: 558px;
+    border-radius: 4px;
+    background-color: #dfd7f2;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    box-sizing: border-box;
+}
+.fileshare-container {
+    align-self: stretch;
+    /* height: 487px; */
+    overflow-y: auto;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    overflow-x: hidden;
+}
+.b24 {
+    position: relative;
+    color: #dfd7f2;
+}
+.parent {
+    /* width: 39px; */
+    gap: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #a086da;
+}
+.write-right {
+    /* width: 558px; */
+    height: 554px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    text-align: left;
+    font-size: 16px;
+    color: #977bd7;
+}
+.write-container {
+    align-self: stretch;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 40px;
+    gap: 67px;
+}
+.lms-right {
+    width: 1406px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 11px 0px;
+    box-sizing: border-box;
+    gap: 27px;
+    text-align: right;
+    color: #747474;
+}
+.lms-contents {
+    width: 100%;
+    position: relative;
+    height: 1350px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 40px;
+    text-align: left;
+    font-size: 24px;
+    color: #1f1f1f;
+    font-family: 'Hancom MalangMalang';
+}
+.fileNumber {
+    cursor: pointer;
+}

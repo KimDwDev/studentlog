@@ -1,0 +1,57 @@
+.tutorspace-menu1 {
+  width: 19%;
+  position: relative;
+  height: 58px;
+}
+.tutorspace-menu {
+  width: 250px;
+  position: relative;
+  height: 58px;
+  color: #eaeaea;
+}
+.tutorspace-menu-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  width: 100%;
+  height: 58px;
+}
+.subjectlist-goback {
+  align-self: stretch;
+  position: relative;
+}
+.tutorspace-menu3 {
+  width: 250px;
+  position: relative;
+  height: 58px;
+  text-align: center;
+}
+.tutorspace-curriculum-stage-su {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+.tutorspace-header-bottom {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  text-align: left;
+}
+.tutorspace-header {
+  width: 95%;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 16px;
+}
+.teacherContentsMenu {
+  cursor: pointer;
+}
